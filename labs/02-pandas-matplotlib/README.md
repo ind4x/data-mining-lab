@@ -8,7 +8,7 @@ visualization workflows using NumPy, Pandas, Matplotlib, and Seaborn.
 ## Lab Structure
 
 ```text
-lab-02-pandas-matplotlib/
+02-pandas-matplotlib/
 ├── README.md                          # Technical specification and laboratory overview
 ├── data/                              # Benchmark case study datasets
 │   ├── movie_scores.csv               # Entertainment ratings and audience reviews
@@ -64,7 +64,7 @@ Raw Tabular Data (CSV)
 Launch Jupyter and open the analysis notebook:
 
 ```bash
-cd lab-02-pandas-matplotlib/src
+cd labs/02-pandas-matplotlib/src
 jupyter notebook pandas-matplotlib-analysis.ipynb
 ```
 

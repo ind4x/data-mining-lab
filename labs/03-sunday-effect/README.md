@@ -10,7 +10,7 @@ from weekday baselines.
 ## Lab Structure
 
 ```text
-lab-03-sunday-effect/
+03-sunday-effect/
 ├── README.md                          # Technical specification and laboratory overview
 ├── data/                              # Granular retail transaction datasets
 │   ├── data-dictionary.csv            # Variable metadata and semantic specifications
@@ -61,7 +61,7 @@ lab-03-sunday-effect/
 Launch Jupyter and run the notebook:
 
 ```bash
-cd lab-03-sunday-effect/src
+cd labs/03-sunday-effect/src
 jupyter notebook sunday-effect-analysis.ipynb
 ```
 

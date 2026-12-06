@@ -8,7 +8,7 @@ centering on the Cross-Industry Standard Process for Data Mining (CRISP-DM) fram
 ## Lab Structure
 
 ```text
-lab-01-intro/
+01-intro/
 ├── README.md                          # Laboratory documentation and conceptual overview
 └── docs/
     └── intro-methodology-report.pdf   # Comprehensive theoretical and architectural methodology report

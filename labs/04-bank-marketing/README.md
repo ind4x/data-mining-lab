@@ -8,7 +8,7 @@ client term deposit subscription outcomes based on direct marketing campaign int
 ## Lab Structure
 
 ```text
-lab-04-bank-marketing/
+04-bank-marketing/
 ├── README.md                          # Technical specification and model comparison benchmarks
 ├── data/                              # Demographic and marketing records
 │   └── bank-marketing.csv             # Structured dataset with 4,119 instances and 20 features
@@ -63,7 +63,7 @@ Raw Marketing Dataset (4,119 samples x 20 features)
 Launch Jupyter and run the notebook:
 
 ```bash
-cd lab-04-bank-marketing/src
+cd labs/04-bank-marketing/src
 jupyter notebook bank-marketing-analysis.ipynb
 ```
 
