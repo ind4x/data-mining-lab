@@ -1,82 +1,22 @@
 # Lab 03: The "Sunday Effect" Retail Transaction Analysis
 
-This laboratory performs exploratory data analysis (EDA) and rigorous statistical
-hypothesis validation on a multi-city retail dataset across Morocco. The objective
-is to evaluate whether consumer purchasing dynamics on Sundays diverge significantly
-from weekday baselines.
+Exploratory data analysis and statistical comparison of Sunday versus weekday purchasing behavior on a multi-city Moroccan retail dataset.
 
----
+## Contents
 
-## Lab Structure
+| Path | Description |
+| :--- | :--- |
+| [src/sunday-effect-analysis.ipynb](src/sunday-effect-analysis.ipynb) | End-to-end analysis notebook covering data cleaning, Sunday/weekday partitioning, hypothesis testing, and city-level breakdowns |
+| [data/retail-synthetic-dataset.csv](data/retail-synthetic-dataset.csv) | Full transaction log across stores and cities (3,515 rows) |
+| [data/retail-sundays.csv](data/retail-sundays.csv) | Filtered Sunday transactions (550 rows) |
+| [data/retail-weekdays.csv](data/retail-weekdays.csv) | Filtered weekday transactions (2,965 rows) |
+| [data/data-dictionary.csv](data/data-dictionary.csv) | Variable definitions, types, constraints, and preprocessing notes (10 fields) |
+| [docs/distribution-amounts-plot.png](docs/distribution-amounts-plot.png) | Basket amount distribution comparison plot |
+| [docs/revenue-contribution-plot.png](docs/revenue-contribution-plot.png) | Revenue contribution breakdown plot |
 
-```text
-03-sunday-effect/
-├── README.md                          # Technical specification and laboratory overview
-├── data/                              # Granular retail transaction datasets
-│   ├── data-dictionary.csv            # Variable metadata and semantic specifications
-│   ├── retail-synthetic-dataset.csv   # Comprehensive transaction records (3,500+ rows)
-│   ├── retail-sundays.csv             # Filtered weekend subset partition
-│   └── retail-weekdays.csv            # Filtered weekday baseline partition
-├── docs/                              # Empirical visualization deliverables
-│   ├── distribution-amounts-plot.png  # Comparative probability density function of basket sizes
-│   └── revenue-contribution-plot.png  # Product-level revenue contribution bar chart
-└── src/
-    └── sunday-effect-analysis.ipynb   # Interactive analysis notebook and statistical tests
-```
-
-### File Responsibilities
-
-- **`src/sunday-effect-analysis.ipynb`**: Complete end-to-end data mining notebook performing schema parsing, temporal feature generation, hypothesis formulation, parametric/non-parametric tests, and geo-spatial consistency validation.
-- **`data/`**: Transaction datasets covering transactions across Casablanca, Rabat, Fes, Agadir, Marrakech, and Tangier.
-- **`docs/`**: Production-ready visualizations highlighting revenue distributions and tech-driven purchase surges.
-
----
-
-## Architecture & Analytical Findings
-
-```text
-+-----------------------+     Temporal Feature Engineering
-|  3,500+ Raw Records   |-------------------------------------+
-+-----------------------+                                     |
-            |                                                 v
-            | Statistical Segmentation          +---------------------------+
-            +---------------------------------->| Day of Week Partitioning  |
-                                                |  - Sunday Cohort          |
-                                                |  - Weekday Cohort         |
-                                                +---------------------------+
-                                                              |
-                                                              v
-+---------------------------------------------------------------------------+
-|                      Hypothesis Testing & Validation                      |
-|  - Mean Basket Comparison: Sunday shows +14% value increase (1,120 MAD)   |
-|  - Revenue Share: 32% of total Sunday sales driven by 3 tech categories   |
-|  - Spatial Stability: Verified across all 6 major Moroccan urban centers  |
-+---------------------------------------------------------------------------+
-```
-
----
-
-## Execution Instructions
-
-Launch Jupyter and run the notebook:
+## Running the Notebook
 
 ```bash
-cd labs/03-sunday-effect/src
+cd src
 jupyter notebook sunday-effect-analysis.ipynb
 ```
-
----
-
-## Technology Stack
-
-- **Language:** Python 3
-- **Data Engineering:** Pandas, NumPy
-- **Statistical Analytics:** SciPy
-- **Visualization:** Matplotlib, Seaborn
-
----
-
-## Author
-
-- **Author:** Youssef Fellah ([ind4x_](https://github.com/ind4x))
-- **Institution:** Mundiapolis University, Engineering Cycle

@@ -1,84 +1,23 @@
-# Lab 04: Bank Marketing Binary Classification Analysis
+# Lab 04: Bank Marketing Binary Classification
 
-This laboratory implements a predictive data mining pipeline to model and forecast
-client term deposit subscription outcomes based on direct marketing campaign interactions.
+Predictive modeling pipeline forecasting client term-deposit subscriptions from direct bank marketing campaign records.
 
----
+## Contents
 
-## Lab Structure
+| Path | Description |
+| :--- | :--- |
+| [src/bank-marketing-analysis.ipynb](src/bank-marketing-analysis.ipynb) | Classification notebook covering EDA, preprocessing, feature scaling, and model evaluation |
+| [data/bank-marketing.csv](data/bank-marketing.csv) | Semicolon-delimited bank marketing dataset (4,119 rows, 20 input features + target) |
 
-```text
-04-bank-marketing/
-├── README.md                          # Technical specification and model comparison benchmarks
-├── data/                              # Demographic and marketing records
-│   └── bank-marketing.csv             # Structured dataset with 4,119 instances and 20 features
-└── src/
-    └── bank-marketing-analysis.ipynb  # Interactive machine learning pipeline and model evaluations
-```
+## Modeling Pipeline
 
-### File Responsibilities
+- **Preprocessing:** Missing/unknown value handling, categorical encoding, train/test split, and `StandardScaler` normalization.
+- **Models Compared:** `LogisticRegression` (baseline), `DecisionTreeClassifier`, and `RandomForestClassifier` (Scikit-learn).
+- **Evaluation Focus:** F1-Score (primary) and Recall (secondary) to account for class imbalance on the minority subscription class.
 
-- **`src/bank-marketing-analysis.ipynb`**: Complete executable Python notebook implementing missing data imputation, one-hot categorical encoding, feature standardization, class imbalance mitigation, baseline Logistic Regression, non-linear Decision Trees, and ensemble Random Forest classification.
-- **`data/bank-marketing.csv`**: Direct marketing campaign dataset containing customer attributes, economic indices, and binary conversion targets.
-
----
-
-## Pipeline Architecture & Model Comparison
-
-```text
-Raw Marketing Dataset (4,119 samples x 20 features)
-                       |
-                       v
-       +-------------------------------+
-       | Preprocessing & Feature Eng.  |
-       |  - Mode imputation            |
-       |  - One-hot encoding           |
-       |  - StandardScaler             |
-       +-------------------------------+
-                       |
-                       +-----------------------+
-                       |                       |
-                       v                       v
-            +---------------------+ +---------------------+
-            | Logistic Regression | |    Decision Tree    |
-            |     (Baseline)      | |   (Non-linear)      |
-            +---------------------+ +---------------------+
-                       |                       |
-                       +-----------+-----------+
-                                   |
-                                   v
-                      +-------------------------+
-                      |   Random Forest Model   |
-                      |  (Ensemble Optimization)|
-                      +-------------------------+
-                                   |
-                                   v
-             F1-Score & Recall Optimization on Minority Class
-```
-
----
-
-## Execution Instructions
-
-Launch Jupyter and run the notebook:
+## Running the Notebook
 
 ```bash
-cd labs/04-bank-marketing/src
+cd src
 jupyter notebook bank-marketing-analysis.ipynb
 ```
-
----
-
-## Technology Stack
-
-- **Language:** Python 3
-- **Data Engineering:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn (`LogisticRegression`, `DecisionTreeClassifier`, `RandomForestClassifier`, `StandardScaler`, `metrics`)
-- **Visualization:** Matplotlib, Seaborn
-
----
-
-## Author
-
-- **Author:** Youssef Fellah ([ind4x_](https://github.com/ind4x))
-- **Institution:** Mundiapolis University, Engineering Cycle
